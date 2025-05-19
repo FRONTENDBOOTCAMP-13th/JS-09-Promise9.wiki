@@ -2,7 +2,7 @@
 
 ---
 
-## 👥 TEAM MEMBERS
+# 👥 TEAM MEMBERS
 
 | 이름 | 역할 | GitHub |
 |:---:|:---:|:---:|
@@ -13,12 +13,12 @@
 
 ---
 
-## 📅 PROJECT DURATION
+# 📅 PROJECT DURATION
 **2025.05.09 ~ 2025.05.23** (15일간)
 
 ---
 
-## 📋 PROJECT OVERVIEW
+# 📋 PROJECT OVERVIEW
 
 ### 🎵 프로젝트 이름
 **두근두근 플레이리스트**
@@ -50,32 +50,19 @@
 
 ---
 
-## 🛠️ TECHNOLOGY STACK
+# 🛠️ TECHNOLOGY STACK
 
-### Frontend Technologies
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+| 구분             | 기술 / 도구                                                                                                                                |
+|----------------|-------------------------------------------------------------------------------------------------------------------------------------------|
+| **프론트엔드 기술** | ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white) |
+| **개발 도구**      | ![Visual Studio Code](https://img.shields.io/badge/Visual_Studio_Code-0078D4?style=for-the-badge&logo=visual%20studio%20code&logoColor=white) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)                          |
+| **버전 관리 및 협업** | ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)                                                                    |
+| **커뮤니케이션 도구** | ![Discord](https://img.shields.io/badge/Discord-7289DA?style=for-the-badge&logo=discord&logoColor=white) ![Notion](https://img.shields.io/badge/Notion-000000?style=for-the-badge&logo=notion&logoColor=white)                                                                 |
+| **배포**           | ![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white)                                                                                                                                    |
 
-### Development Tools
-![Visual Studio Code](https://img.shields.io/badge/Visual_Studio_Code-0078D4?style=for-the-badge&logo=visual%20studio%20code&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
-
-### Version Control & Collaboration
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-
-### Communication Tools
-![Discord](https://img.shields.io/badge/Discord-7289DA?style=for-the-badge&logo=discord&logoColor=white)
-![Notion](https://img.shields.io/badge/Notion-000000?style=for-the-badge&logo=notion&logoColor=white)
-
-### Deployment
-![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white)
 
 ---
 
-## 📖 WIKI NAVIGATION
+# 📖 WIKI NAVIGATION
 - [노션 프로젝트 페이지](https://www.notion.so/Promise9-1ed73873401a8001b699fa886d2dda88)
 - [피그마 디자인](https://embed.figma.com/design/yw1kFJ3jGXqfYX513tzum7/playlist?node-id=0-1&t=fFRDrQ3K2yU8cYEk-1&embed-host=notion&footer=false&theme=system)
