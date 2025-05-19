@@ -4,12 +4,12 @@
 
 # 👥 TEAM MEMBERS
 
-| 이름 | 역할 | GitHub |
-|:---:|:---:|:---:|
-| **박선영** | PM / Scrum Master | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/seonyoungg) |
-| **배샛별** | QA / 문서관리 | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Stella97415) |
-| **이진현** | PL | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/imnotpossib1e) |
-| **최승진** | QA / 디자인 | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/apppiel) |
+|                                                ![박선영](https://github.com/FRONTENDBOOTCAMP-13th/JS-09-Promise9/raw/develop/public/assets/img/member/psy.png)                                                |                                                ![배샛별](https://github.com/FRONTENDBOOTCAMP-13th/JS-09-Promise9/raw/develop/public/assets/img/member/bsb.png)                                                 |                                                 ![이진현](https://github.com/FRONTENDBOOTCAMP-13th/JS-09-Promise9/raw/develop/public/assets/img/member/ijh.png)                                                  |                                              ![최승진](https://github.com/FRONTENDBOOTCAMP-13th/JS-09-Promise9/raw/develop/public/assets/img/member/csj.png)                                               |
+| :----------------------------------------------------------------------------------------------------------------------------------: | :-----------------------------------------------------------------------------------------------------------------------------------: | :-------------------------------------------------------------------------------------------------------------------------------------: | :-------------------------------------------------------------------------------------------------------------------------------: |
+|                                                              **박선영**                                                              |                                                              **배샛별**                                                               |                                                               **이진현**                                                                |                                                            **최승진**                                                             |
+|                                                          PM / Scrum Master                                                           |                                                             QA / 문서관리                                                             |                                                                   PL                                                                    |                                                            QA / 디자인                                                            |
+| [![GitHub](https://img.shields.io/badge/GITHUB-000000?style=flat-square&logo=github&logoColor=white)](https://github.com/seonyoungg) | [![GitHub](https://img.shields.io/badge/GITHUB-000000?style=flat-square&logo=github&logoColor=white)](https://github.com/Stella97415) | [![GitHub](https://img.shields.io/badge/GITHUB-000000?style=flat-square&logo=github&logoColor=white)](https://github.com/imnotpossib1e) | [![GitHub](https://img.shields.io/badge/GITHUB-000000?style=flat-square&logo=github&logoColor=white)](https://github.com/apppiel) |
+
 
 ---
 
