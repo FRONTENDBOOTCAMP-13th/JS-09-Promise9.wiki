@@ -63,6 +63,6 @@
 
 ---
 
-# 📖 WIKI NAVIGATION
+# 📖 PROJECT RESOURCES
 - [노션 프로젝트 페이지](https://www.notion.so/Promise9-1ed73873401a8001b699fa886d2dda88)
 - [피그마 디자인](https://embed.figma.com/design/yw1kFJ3jGXqfYX513tzum7/playlist?node-id=0-1&t=fFRDrQ3K2yU8cYEk-1&embed-host=notion&footer=false&theme=system)
