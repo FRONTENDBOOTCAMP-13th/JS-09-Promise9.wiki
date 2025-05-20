@@ -60,7 +60,7 @@ module.exports = config;
 ```
   
   2. ES Modules 방식 (`prettier.config.js` 또는 `prettier.config.mjs`)
-     - 최신 Node.js 또는 ESM 환경에서 사용하는 방식
+    - 최신 Node.js 또는 ESM 환경에서 사용하는 방식
 ```ts
 // prettier.config.js 또는 prettier.config.mjs
 
