@@ -113,7 +113,26 @@ export default config;
 <details>
 <summary>📝 회의내용 </summary>
 
-- 회의내용
+- 배경 전환 작업  
+  → `nextScene` 값에 따라 배경 변경  
+  담당: **선영**
+
+- 감정에 따른 인물 사진 변경  
+  담당: **진현**
+
+- 사용자 이름 삽입  
+  → `username`에 사용자 이름 반영  
+  담당: **진현**
+
+- UI 메인화면 작업  
+  담당: **승진**  
+  - 시작화면  
+  - 인풋화면  
+  - 사용자 선택화면
+
+- 프롬프트 관련 키워드  
+  - `teenage`, `summer uniform`, `school uniform`, `blue hair`, `worried`, `red ribbon`, ...
+
 
 </details>
 <details>
@@ -133,15 +152,15 @@ export default config;
 ### 📅 5월 16일 (금)
 
 <details>
-<summary>📝 회의내용 </summary>
-
-- 회의내용
-
-</details>
-<details>
 <summary>🌳 데일리스크럼</summary>
 
-- 회의내용
+| 이름 | 어제 한 일 | 오늘 할 일 | 도움이 필요한 부분 |
+|------|------------|-------------|----------------------|
+| 🐥 선영 | - 배경화면UI 추가 스타일링<br>- 메인화면UI 관련 컴포넌트 제작<br>- result.html 관련 ts파일 주석정리 | - 결과화면 마무리<br>&nbsp;&nbsp;↳ 프로그레스바 조정 (일부 AI 도움 받음)<br>- 메인화면 UI 업데이트 | - 없음 (이전 음악 종료 처리 이슈 등에서 도움받은 듯함) |
+| 😺 샛별 | - 감정 저장 ts 파일 리팩토링 & 주석 추가<br>- 이스터에그 기능 추가<br>- AI 이미지 서치 (w. 진현님) | - README 파일 정리<br>- WIKI 정리<br>- 배경음악 찾기 및 html 상단 버튼 연동<br>&nbsp;&nbsp;↳ [자료1](https://blog.naver.com/thisisgame/223721300240)<br>&nbsp;&nbsp;↳ [자료2](https://inpa.tistory.com/entry/JS-%F0%9F%93%9A-%EC%9D%8C%EC%95%85-%EA%B0%9D%EC%B2%B4Audio-%EB%8B%A4%EB%A3%A8%EA%B8%B0) | - CSS로 화면 상단에 볼륨 조절 아이콘 고정 |
+| 🐰 진현 | - 감정 점수 분기 기능<br>- 이스터에그 분기 기능 | - 캐릭터 이미지 배경 제거<br>- data-gender → img 처리 함수<br>- 대화 흐름에 따라 배경 전환<br>- 결과화면 가기 전 섹션 추가<br>- 유저 이름, 캐릭터 이름 화면 표시 | - iOS 모바일에서 재생버튼 2번 눌러야 하는 문제 해결<br>&nbsp;&nbsp;↳ [참고자료](https://always-hyeppy.tistory.com/entry/%EC%95%84%EC%9D%B4%ED%8F%B0%EC%97%90%EC%84%9C-%EB%AA%A8%EB%B0%94%EC%9D%BC-%EC%9B%B9%EC%82%AC%ED%8C%8C%EB%A6%AC-%EA%B0%9C%EB%B0%9C%EC%9E%90%EB%AA%A8%EB%93%9C-%ED%99%95%EC%9D%B8%ED%95%98%EA%B8%B0) |
+| 🦁 승진 | - 피그마 배경 마무리 (NovelAI/GPT)<br>- 메인화면 UI (Input/Select)<br>- localStorage: 사용자 이름 & 성별 저장 | - 대화 흐름 결과에 따른 배열값 저장 | - 대화 상태값 실시간 저장 + 이어서 진행 기능<br>- 메뉴 버튼 통해 저장 내역 리스트 출력 기능 |
+
 
 </details>
 <br>
@@ -151,13 +170,52 @@ export default config;
 <details>
 <summary>📝 회의내용 </summary>
 
-- 회의내용
+- 메인페이지  
+  - 로컬스토리지 관련: 메인페이지 START 버튼 클릭 시 초기화 @승진
 
-</details>
-<details>
-<summary>🌳 데일리스크럼</summary>
+- 테스트페이지  
+  - 게임진행 UI 변경 필요 @선영  
+    - 이전/다음 버튼 위치 변경  
+    - 한글로 할 것인지 아이콘으로 할 것인지 의논 필요 
+  - 캐릭터 이름 설정 @샛별  
+    - 여자 캐릭터: 유키 @진현  
+    - 남자 캐릭터: 카이 @진현  
+  - BGM 제어 @샛별  
+  - HighScore 관련 @진현  
+    - 오타 수정 필요 (highSchore → highScore)  
+    - 최고점수 관련 scene 반영 타이밍 조정 (512, 513 위치 변경)  
+    - 마지막 결과 감정점수 합산 반영 확인  
+  - 나레이션 네임태그 삭제 @진현  
+    - 이미지 참고
 
-- 회의내용
+- 결과페이지  
+  - 결과페이지 username 연동 @선영  
+  - 다시하기 버튼 → 메인으로 이동 @선영  
+  - 결과페이지 음악 재생 관련 @선영  
+    - 아이폰에서 재생버튼 두 번 눌러야 하는 이슈  
+    - 일반 재생 방식 고려  
+
+- 인덱스페이지  
+  - 제작 예정 @선영  
+  - 추가 의논 필요
+
+- 배포  
+  - meta-tag 설정 (공유 시 이미지 관련)  
+  - 파비콘  
+  - 배경화면 이미지 최적화 (webp 변환 및 이미지 크기 조정 3개)  
+  - 캐릭터 이미지 경로 수정 @진현  
+  - 다음 버튼 UI 수정  
+    - 모바일에서 너무 빠르게 누르면 다음 선택지와 겹치는 현상 있음
+
+- 문서화 작업 @샛별  
+  - README 작성  
+  - WIKI 정리  
+
+- 공유하기 관련  
+  - 주소 설정 확인  
+  - 공유 이미지 변경 필요 @승진  
+    - 이미지 참고
+
 
 </details>
 <br>
