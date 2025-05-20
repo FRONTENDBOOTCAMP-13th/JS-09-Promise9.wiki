@@ -1,4 +1,4 @@
-### 📅 5월 19일 (일)
+### 📅 5월 19일 (월)
 
 <details>
 <summary>📝 회의내용 </summary>
@@ -8,7 +8,7 @@
 </details>
 <br>
 
-### 📅 5월 20일 (월)
+### 📅 5월 20일 (화)
 
 <details>
 <summary>📝 회의내용 </summary>
