@@ -1,4 +1,4 @@
-### 📅 5월 21일 (화)
+### 📅 5월 21일 (수)
 
 <details>
 <summary>📝 회의내용 </summary>
@@ -8,7 +8,7 @@
 </details>
 <br>
 
-### 📅 5월 22일 (수)
+### 📅 5월 22일 (목)
 
 <details>
 <summary>📝 회의내용 </summary>
