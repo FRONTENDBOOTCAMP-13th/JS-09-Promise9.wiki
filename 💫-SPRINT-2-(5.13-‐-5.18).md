@@ -77,7 +77,16 @@ const config = {
 
 export default config;
 ```
+</details>
+<details>
+<summary>🌳 데일리스크럼</summary>  
 
+| 팀원 | 어제 한 일 | 오늘 할 일 | 도움이 필요한 부분 |
+|------|------------|-------------|--------------------|
+| 🐥 선영 | 프로젝트 세팅 | - 음악 재생 리스트 목록 완성 (테마별 5개)<br>- 음악 재생 기능 개발 ✨<br>&nbsp;&nbsp;&nbsp;&nbsp;- 페이지 로딩 시 음악 랜덤 재생<br>&nbsp;&nbsp;&nbsp;&nbsp;- 일시정지 버튼 구현 | 없음 |
+| 😺 샛별 | 없음 | - 감정 점수 누적, EA 관련 저장(true)<br>- 저장 기능 개발 ✨ | 없음 |
+| 🐰 진현 | 없음 | - main.html 시나리오 추가 작성<br>- 분기 구조 기능 개발 ✨ | 없음 |
+| 🦁 승진 | 없음 | - 감정 공유 기능 개발 ✨<br>- 장소별 배경 AI 제작<br>&nbsp;&nbsp;&nbsp;&nbsp;(등굣길, 복도, 급식실, 매점 등) | 없음 |
 
 
 </details>
@@ -87,6 +96,12 @@ export default config;
 
 <details>
 <summary>📝 회의내용 </summary>
+
+- 회의내용
+
+</details>
+<details>
+<summary>🌳 데일리스크럼</summary>
 
 - 회의내용
 
@@ -101,6 +116,12 @@ export default config;
 - 회의내용
 
 </details>
+<details>
+<summary>🌳 데일리스크럼</summary>
+
+- 회의내용
+
+</details>
 <br>
 
 ### 📅 5월 16일 (금)
@@ -111,12 +132,24 @@ export default config;
 - 회의내용
 
 </details>
+<details>
+<summary>🌳 데일리스크럼</summary>
+
+- 회의내용
+
+</details>
 <br>
 
 ### 📅 5월 18일 (일)
 
 <details>
 <summary>📝 회의내용 </summary>
+
+- 회의내용
+
+</details>
+<details>
+<summary>🌳 데일리스크럼</summary>
 
 - 회의내용
 
