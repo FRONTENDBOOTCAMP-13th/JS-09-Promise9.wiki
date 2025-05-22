@@ -4,7 +4,7 @@
 
 # 👥 TEAM MEMBERS
 
-| <img src="https://raw.githubusercontent.com/FRONTENDBOOTCAMP-13th/JS-09-Promise9/develop/public/assets/img/member/psy.webp" width="170"/> | <img src="https://raw.githubusercontent.com/FRONTENDBOOTCAMP-13th/JS-09-Promise9/develop/public/assets/img/member/bsb.webp" width="170"/> | <img src="https://raw.githubusercontent.com/FRONTENDBOOTCAMP-13th/JS-09-Promise9/develop/public/assets/img/member/ijh.webp" width="170"/> | <img src="https://raw.githubusercontent.com/FRONTENDBOOTCAMP-13th/JS-09-Promise9/develop/public/assets/img/member/csj.webp" width="170"/> |
+| <img src="https://raw.githubusercontent.com/FRONTENDBOOTCAMP-13th/JS-09-Promise9/develop/public/assets/img/member/park.gif" width="170"/> | <img src="https://raw.githubusercontent.com/FRONTENDBOOTCAMP-13th/JS-09-Promise9/develop/public/assets/img/member/bae.gif" width="170"/> | <img src="https://raw.githubusercontent.com/FRONTENDBOOTCAMP-13th/JS-09-Promise9/develop/public/assets/img/member/lee.gif" width="170"/> | <img src="https://raw.githubusercontent.com/FRONTENDBOOTCAMP-13th/JS-09-Promise9/develop/public/assets/img/member/choi.gif" width="170"/> |
 | :--: | :--: | :--: | :--: |
 | **박선영** | **배샛별** | **이진현** | **최승진** |
 | PM / Scrum Master | QA / 문서관리 | PL | QA / 디자인 |
