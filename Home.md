@@ -1,7 +1,7 @@
 # 멋쟁이 사자처럼 JS 프로젝트 9팀 ✨ Promise9 💝
 
 🔗 [ 💝 두근두근 플레이리스트 💝 바로가기](https://dokidoki-playlists.netlify.app/)
-
+📢 Mac 사용자의 경우, Chrome이 아닌 Safari 웹 브라우저를 이용해 주시기 바랍니다.
 
 ---
 
